@@ -1,0 +1,167 @@
+{
+  "heading": "Area and perimeter of Rhombus",
+  "topics": [
+    {
+        "heading": "Area and perimeter of Rhombus",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The side of a rhombus is 12.5 cm. Find the perimeter."],
+    "options": [
+      { "text": "50 cm" },
+      { "text": "48 cm" },
+      { "text": "45 cm" },
+      { "text": "40 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["A rhombus-shaped board has each side of 45 cm. What is its boundary length?"],
+    "options": [
+      { "text": "180 cm" },
+      { "text": "160 cm" },
+      { "text": "190 cm" },
+      { "text": "200 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A rhombus has a perimeter of 100 cm. What is the length of one side?"],
+    "options": [
+      { "text": "20 cm" },
+      { "text": "25 cm" },
+      { "text": "30 cm" },
+      { "text": "15 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Diagonals of a rhombus are 10 cm and 24 cm. What is its perimeter?"],
+    "options": [
+      { "text": "52 cm" },
+      { "text": "60 cm" },
+      { "text": "64 cm" },
+      { "text": "68 cm" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["A rhombus always has 4 equal sides."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" },
+      { "text": "Sometimes" },
+      { "text": "Depends on the angle" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["If the perimeter of a rhombus is 88 cm, then one side is ______ cm"],
+    "input": [""],
+    "answer": ["22"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["The perimeter of a rhombus with each side 8.5 cm is ______ cm"],
+    "input": [""],
+    "answer": ["34"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["The area of the following rhombus is ______ cm²"],
+    "input": [""],
+    "answer": ["144"],
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["A rhombus has diagonals 18 cm and 10 cm. Find its area."],
+    "options": [
+      { "text": "30 cm²" },
+      { "text": "35 cm²" },
+      { "text": "90 cm²" },
+      { "text": "80 cm²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["The area of a rhombus is 80 cm² and one diagonal is 16 cm. Find the other diagonal."],
+    "options": [
+      { "text": "6 cm" },
+      { "text": "10 cm" },
+      { "text": "12 cm" },
+      { "text": "8 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A rhombus-shaped garden has diagonals of 40 m and 30 m. What is its area?"],
+    "options": [
+      { "text": "300 m²" },
+      { "text": "200 m²" },
+      { "text": "400 m²" },
+      { "text": "600 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Find the perimeter and area of the following rhombus.<br>Perimeter = ______ cm<br>Area = ______ cm²"],
+    "input": ["",""],
+    "answer": ["100","336"],
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["Diagonals are 9.5 cm and 6.4 cm. Find the area."],
+    "options": [
+      { "text": "24.0 cm²" },
+      { "text": "24.5 cm²" },
+      { "text": "23.4 cm²" },
+      { "text": "30.4 cm²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["The area of the following rhombus is ______ cm²"],
+    "input": [""],
+    "answer": ["1550"],
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["The area of the following rhombus is 300 cm² and one diagonal is shown in the diagram.<br> The other diagonal is ______ cm"],
+    "input": [""],
+    "answer": ["30"],
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["The value of p for the following rhombus is ______ degree"],
+    "input": [""],
+    "answer": ["20"],
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["The value of p for the following rhombus is ______ degree"],
+    "input": [""],
+    "answer": ["20"],
+    "image": "./assests/images/question/8.png"
+  }
+]
+
+
+
+      }
+  ]
+}
